@@ -1,0 +1,236 @@
+.detail-page {
+  padding: 40px 0;
+  width: 100%;
+}
+
+.product-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 2fr;
+  gap: 64px;
+  align-items: start;
+  margin-bottom: 72px;
+  text-align: left;
+}
+
+/* Left Column cover styling */
+.product-cover-column {
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: calc(var(--header-height) + 40px);
+}
+
+/* Right Column details styling */
+.product-info-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-genre-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brand);
+  background-color: var(--color-brand-light);
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+.product-title {
+  font-size: 3rem;
+  color: var(--color-espresso);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.product-author {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--color-espresso-light);
+  margin-bottom: 16px;
+}
+
+.product-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--color-espresso-light);
+  margin-bottom: 24px;
+}
+
+.product-meta-row .rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.meta-divider {
+  color: var(--color-border);
+  font-weight: 900;
+}
+
+.product-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.product-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-brand);
+}
+
+.product-original-price {
+  font-size: 1.25rem;
+  color: var(--color-espresso-muted);
+  text-decoration: line-through;
+}
+
+.product-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-espresso-light);
+  margin-bottom: 32px;
+  max-width: 680px;
+}
+
+/* Actions panel */
+.product-actions-bar {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 40px;
+}
+
+.add-bag-btn {
+  flex: 2;
+  height: 48px;
+  border-radius: 24px;
+  font-size: 1rem;
+}
+
+.add-bag-btn.added {
+  background-color: #2D6A4F;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.15);
+}
+
+.wishlist-btn {
+  flex: 1;
+  height: 48px;
+  border-radius: 24px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.wishlist-btn.active {
+  border-color: var(--color-brand);
+  color: var(--color-brand);
+  background-color: var(--color-brand-light);
+}
+
+.wishlist-btn .heart-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+/* Specs Sheet */
+.product-specs-sheet {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 32px;
+  width: 100%;
+  max-width: 680px;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.spec-key {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-espresso-muted);
+}
+
+.spec-val {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-espresso);
+}
+
+/* Recommendations Shelf */
+.recommendations-section {
+  border-top: 1px solid var(--color-border);
+  padding-top: 48px;
+}
+
+/* Page Error fallback layout */
+.error-container {
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Responsive Overrides */
+@media (max-width: 1024px) {
+  .product-layout {
+    gap: 40px;
+  }
+  .product-title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .product-cover-column {
+    position: static;
+  }
+  .product-title {
+    font-size: 2.25rem;
+  }
+  .product-specs-sheet {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-title {
+    font-size: 1.8rem;
+  }
+  .product-actions-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .add-bag-btn, .wishlist-btn {
+    width: 100%;
+    flex: none;
+  }
+  .product-specs-sheet {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

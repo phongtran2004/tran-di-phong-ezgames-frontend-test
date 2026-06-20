@@ -1,0 +1,277 @@
+.home-page {
+  padding: 40px 0;
+  width: 100%;
+}
+
+/* Hero Slideshow Section */
+.hero-slideshow-section {
+  margin-bottom: 56px;
+  width: 100%;
+}
+
+.hero-slide-container {
+  position: relative;
+  border-radius: 8px;
+  height: 480px;
+  padding: 60px 80px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: var(--color-white);
+  box-shadow: var(--shadow-md);
+  transition: background-color 0.5s ease;
+}
+
+/* Arrows */
+.slide-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: var(--color-white);
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+  transition: var(--transition-fast);
+}
+
+.slide-arrow:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.slide-arrow.prev {
+  left: 24px;
+}
+
+.slide-arrow.next {
+  right: 24px;
+}
+
+/* Slide Info Content */
+.slide-content {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 4;
+}
+
+.slide-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  opacity: 0.9;
+  margin-bottom: 16px;
+}
+
+.slide-title {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.slide-desc {
+  font-size: 1rem;
+  line-height: 1.5;
+  opacity: 0.85;
+  margin-bottom: 32px;
+}
+
+.slide-action-btn {
+  padding: 14px 28px;
+  border-radius: 28px;
+}
+
+/* Dots Navigation */
+.slide-dots {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 5;
+}
+
+.slide-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  transition: var(--transition-smooth);
+}
+
+.slide-dot.active {
+  width: 24px;
+  border-radius: 4px;
+  background-color: var(--color-gold);
+}
+
+/* Genre Section */
+.genre-navigation-section {
+  margin-bottom: 56px;
+}
+
+.home-section-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+  margin-bottom: 24px;
+}
+
+.genre-grid-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.genre-card {
+  border-radius: 6px;
+  padding: 20px 24px;
+  color: var(--color-white);
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.genre-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.genre-card-title {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.genre-card-count {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* Shelves Sections */
+.home-shelf-section {
+  margin-bottom: 56px;
+}
+
+/* Middle Promo Banner Callout */
+.promo-callout-section {
+  margin-bottom: 56px;
+}
+
+.promo-box {
+  background-color: var(--cover-green);
+  border-radius: 8px;
+  padding: 48px 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+
+.promo-text-content {
+  max-width: 600px;
+}
+
+.promo-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.promo-title {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.promo-desc {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.promo-action-btn {
+  padding: 14px 28px;
+  font-size: 1rem;
+}
+
+/* Responsive Styles for Home page elements */
+@media (max-width: 1024px) {
+  .hero-slide-container {
+    height: 400px;
+    padding: 48px;
+  }
+  .slide-title {
+    font-size: 2.5rem;
+  }
+  .genre-grid-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .promo-box {
+    padding: 36px 40px;
+  }
+  .promo-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-slide-container {
+    height: 340px;
+    padding: 36px 56px;
+  }
+  .slide-arrow {
+    display: none; /* Hide arrows on small screens, rely on dots/swipe */
+  }
+  .slide-title {
+    font-size: 2rem;
+  }
+  .slide-desc {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+  .promo-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slide-container {
+    height: auto;
+    min-height: 300px;
+    padding: 32px 24px 48px 24px;
+  }
+  .slide-title {
+    font-size: 1.75rem;
+  }
+  .genre-grid-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .genre-card {
+    height: 100px;
+    padding: 16px;
+  }
+}

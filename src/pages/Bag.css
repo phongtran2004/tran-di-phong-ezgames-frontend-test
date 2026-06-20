@@ -1,0 +1,378 @@
+.bag-page {
+  padding: 40px 0;
+  width: 100%;
+}
+
+.bag-page-title {
+  font-size: 2.5rem;
+  color: var(--color-espresso);
+  font-weight: 700;
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+/* Empty State */
+.bag-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  text-align: center;
+  background-color: var(--bg-cream-light);
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.empty-bag-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.empty-bag-title {
+  font-size: 1.5rem;
+  color: var(--color-espresso);
+  margin-bottom: 8px;
+}
+
+.empty-bag-desc {
+  font-size: 0.95rem;
+  color: var(--color-espresso-light);
+  margin-bottom: 24px;
+  max-width: 400px;
+}
+
+/* Two Column Layout */
+.bag-layout-columns {
+  display: grid;
+  grid-template-columns: 2fr 1.1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Items list */
+.bag-items-column {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.cart-item-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border);
+  gap: 20px;
+  text-align: left;
+}
+
+.cart-item-cover-wrapper {
+  width: 64px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Override standard cover layout size inside cart */
+.cart-item-cover-wrapper .book-cover-wrapper.size-standard {
+  min-height: 96px;
+  padding: 10px;
+  border-radius: 2px 4px 4px 2px;
+}
+
+.cart-item-cover-wrapper .cover-title {
+  font-size: 0.65rem !important;
+  margin-top: 12px !important;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cart-item-cover-wrapper .cover-author {
+  font-size: 0.45rem !important;
+  margin-bottom: 0 !important;
+}
+
+.cart-item-cover-wrapper .book-spine-effect {
+  width: 6px;
+}
+
+.cart-item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.cart-item-title {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+  cursor: pointer;
+}
+
+.cart-item-title:hover {
+  color: var(--color-brand);
+}
+
+.cart-item-author {
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--color-espresso-light);
+}
+
+.cart-item-remove-btn {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-brand);
+  text-decoration: underline;
+  margin-top: 4px;
+}
+
+.cart-item-remove-btn:hover {
+  color: var(--color-brand-hover);
+}
+
+/* Quantity Control Buttons */
+.cart-item-quantity-control {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background-color: var(--color-white);
+  padding: 2px;
+  height: 36px;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-espresso-light);
+}
+
+.qty-btn:hover {
+  background-color: var(--bg-cream-light);
+  color: var(--color-espresso);
+}
+
+.qty-val {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-espresso);
+  width: 36px;
+  text-align: center;
+}
+
+/* Price Box */
+.cart-item-price-column {
+  width: 100px;
+  text-align: right;
+}
+
+.cart-item-price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+}
+
+/* Summary Box */
+.order-summary-card {
+  background-color: var(--bg-cream-light);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 32px;
+  text-align: left;
+}
+
+.summary-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+  margin-bottom: 24px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9375rem;
+  color: var(--color-espresso-light);
+  margin-bottom: 16px;
+}
+
+.summary-divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: 20px 0;
+}
+
+.grand-total-row {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+  margin-bottom: 24px;
+}
+
+.grand-total-val {
+  color: var(--color-brand);
+}
+
+.checkout-action-btn {
+  width: 100%;
+  height: 46px;
+  border-radius: 23px;
+  font-size: 0.95rem;
+}
+
+.checkout-hint {
+  font-size: 0.75rem;
+  color: var(--color-espresso-muted);
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* Free Shipping Goal Indicator */
+.shipping-upsell-container {
+  margin: 16px 0 24px 0;
+}
+
+.shipping-progress-bar-bg {
+  height: 6px;
+  background-color: var(--color-border);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.shipping-progress-bar-fill {
+  height: 100%;
+  background-color: var(--color-brand);
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.shipping-progress-bar-fill[style*="width: 100%"] {
+  background-color: #2D6A4F;
+}
+
+.shipping-upsell-text {
+  font-size: 0.8125rem;
+  color: var(--color-espresso-light);
+}
+
+.free-shipping-success {
+  color: #2D6A4F;
+  font-weight: 600;
+}
+
+/* Success page */
+.success-page {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.success-icon-badge {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #2D6A4F;
+  color: var(--color-white);
+  font-size: 2.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.2);
+}
+
+.success-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--color-espresso);
+}
+
+.success-order-id {
+  font-size: 1rem;
+  color: var(--color-espresso-light);
+  margin-bottom: 24px;
+}
+
+.success-details-card {
+  background-color: var(--bg-cream-light);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 32px;
+  width: 100%;
+  text-align: left;
+}
+
+.success-details-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #2D6A4F;
+}
+
+.success-details-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-espresso-light);
+}
+
+.success-btn {
+  width: 240px;
+}
+
+/* Responsive Overrides */
+@media (max-width: 900px) {
+  .bag-layout-columns {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 580px) {
+  .cart-item-card {
+    flex-wrap: wrap;
+    position: relative;
+    padding-bottom: 16px;
+  }
+  .cart-item-price-column {
+    position: absolute;
+    bottom: 16px;
+    right: 0;
+    width: auto;
+  }
+  .cart-item-quantity-control {
+    margin-left: 84px; /* Align with book details start */
+  }
+}
+
+@media (max-width: 480px) {
+  .bag-page-title {
+    font-size: 2rem;
+  }
+  .success-title {
+    font-size: 1.75rem;
+  }
+  .order-summary-card {
+    padding: 20px;
+  }
+}

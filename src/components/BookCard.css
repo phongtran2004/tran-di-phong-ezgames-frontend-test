@@ -1,0 +1,81 @@
+.book-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  background: transparent;
+  transition: var(--transition-smooth);
+}
+
+.book-card-cover-container {
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.book-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.book-card-title {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-espresso);
+  line-height: 1.3;
+  margin: 0;
+  
+  /* Ellipsis truncation for single-line consistency */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-card-author {
+  font-size: 0.8125rem;
+  font-style: italic;
+  color: var(--color-espresso-light);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.book-card-price-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.book-card-price {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-brand);
+}
+
+.book-card-original-price {
+  font-size: 0.8125rem;
+  color: var(--color-espresso-muted);
+  text-decoration: line-through;
+}
+
+.book-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-espresso-light);
+}
+
+.book-card-rating .star-icon {
+  color: var(--color-gold);
+  font-size: 0.9rem;
+}

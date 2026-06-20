@@ -1,0 +1,131 @@
+.list-page {
+  padding: 40px 0;
+  width: 100%;
+}
+
+/* Header section */
+.list-header-section {
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.list-title {
+  font-size: 2.5rem;
+  color: var(--color-espresso);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.list-count {
+  font-size: 0.9375rem;
+  color: var(--color-espresso-light);
+}
+
+/* Action controls bar */
+.list-actions-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 24px;
+}
+
+.category-pills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sorting-selector-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.sort-label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-espresso-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sort-dropdown {
+  padding: 8px 32px 8px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--color-border);
+  background-color: var(--bg-cream-light);
+  font-size: 0.875rem;
+  color: var(--color-espresso);
+  cursor: pointer;
+  height: 38px;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23524B46' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+/* Empty State */
+.list-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  text-align: center;
+  background-color: var(--bg-cream-light);
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.empty-state-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.empty-state-title {
+  font-size: 1.5rem;
+  color: var(--color-espresso);
+  margin-bottom: 8px;
+}
+
+.empty-state-desc {
+  font-size: 0.95rem;
+  color: var(--color-espresso-light);
+  margin-bottom: 24px;
+  max-width: 400px;
+}
+
+/* Responsive Overrides */
+@media (max-width: 900px) {
+  .list-actions-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .sorting-selector-container {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .sort-dropdown {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .list-title {
+    font-size: 2rem;
+  }
+  .category-pills-container {
+    width: 100%;
+  }
+  .pill-btn {
+    flex: 1 1 calc(50% - 8px); /* Let pills scale grid-like on small screens */
+    text-align: center;
+  }
+}

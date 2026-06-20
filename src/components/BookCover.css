@@ -1,0 +1,164 @@
+.book-cover-wrapper {
+  position: relative;
+  border-radius: 4px 6px 6px 4px;
+  box-shadow: var(--shadow-cover);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--color-white);
+  overflow: hidden;
+  user-select: none;
+  transition: var(--transition-smooth);
+}
+
+/* 3D book spine highlight and shade */
+.book-spine-effect {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0.1) 25%,
+    rgba(255, 255, 255, 0.15) 45%,
+    rgba(255, 255, 255, 0.05) 55%,
+    rgba(0, 0, 0, 0.15) 85%,
+    rgba(0, 0, 0, 0.25) 100%
+  );
+  z-index: 2;
+  border-radius: 4px 0 0 4px;
+}
+
+.book-inner-shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at 50% 10%,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+  z-index: 1;
+}
+
+.book-edge-effect {
+  position: absolute;
+  bottom: 0;
+  left: 14px;
+  right: 0;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+/* Cover Content Layout */
+.cover-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+  z-index: 3;
+  padding-left: 8px; /* Offset for spine */
+}
+
+/* Sizing Modifiers */
+.book-cover-wrapper.size-standard {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  min-height: 220px;
+}
+
+.book-cover-wrapper.size-standard .cover-title {
+  font-size: 1.125rem;
+  line-height: 1.3;
+  margin-top: 36px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.book-cover-wrapper.size-standard .cover-author {
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-style: italic;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.book-cover-wrapper.size-large {
+  width: 320px;
+  height: 460px;
+  padding: 40px;
+  border-radius: 6px 8px 8px 6px;
+}
+
+.book-cover-wrapper.size-large .book-spine-effect {
+  width: 20px;
+}
+
+.book-cover-wrapper.size-large .cover-title {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin-top: 60px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.book-cover-wrapper.size-large .cover-author {
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  font-style: italic;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+/* Badges on Covers */
+.cover-badge {
+  position: absolute;
+  top: 12px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  border-radius: 2px;
+  z-index: 4;
+  text-shadow: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cover-badge.bestseller {
+  left: 20px;
+  background-color: var(--color-gold);
+  color: var(--color-espresso);
+}
+
+.cover-badge.new {
+  right: 12px;
+  background-color: var(--color-white);
+  color: var(--color-espresso);
+}
+
+/* Hover effects for cover components */
+.book-cover-wrapper.size-standard:hover {
+  transform: translateY(-6px) rotate(1deg);
+  box-shadow: 0 16px 28px rgba(30, 22, 17, 0.25), inset -8px 0 16px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsiveness for Detail Page large cover */
+@media (max-width: 768px) {
+  .book-cover-wrapper.size-large {
+    width: 240px;
+    height: 350px;
+    padding: 24px;
+  }
+  .book-cover-wrapper.size-large .cover-title {
+    font-size: 1.5rem;
+    margin-top: 40px;
+  }
+}

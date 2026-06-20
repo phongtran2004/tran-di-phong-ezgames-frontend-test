@@ -1,0 +1,229 @@
+.site-footer {
+  background-color: var(--color-espresso);
+  color: var(--color-border);
+  padding: 64px 0 32px 0;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* Footer layout columns */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
+  gap: 32px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Logo block */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.footer-logo-badge {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-gold);
+  color: var(--color-espresso);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.footer-logo-text {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-white);
+}
+
+.footer-desc {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-espresso-muted);
+}
+
+/* Social icons */
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-espresso-light);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8125rem;
+  color: var(--color-border);
+  font-weight: 500;
+}
+
+.social-icon:hover {
+  background-color: var(--color-border);
+  color: var(--color-espresso);
+  border-color: var(--color-border);
+}
+
+/* Link Columns */
+.footer-col-title {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-gold);
+  margin-bottom: 4px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links button, .footer-links a {
+  font-size: 0.875rem;
+  color: var(--color-espresso-muted);
+  text-align: left;
+  display: block;
+}
+
+.footer-links button:hover, .footer-links a:hover {
+  color: var(--color-white);
+  transform: translateX(2px);
+}
+
+/* Newsletter Column */
+.newsletter-desc {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-espresso-muted);
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+
+.newsletter-input-wrapper {
+  display: flex;
+  width: 100%;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 4px 0 0 4px;
+  border: 1px solid var(--color-espresso-light);
+  border-right: none;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-white);
+  font-size: 0.875rem;
+  height: 42px;
+}
+
+.newsletter-input::placeholder {
+  color: var(--color-espresso-muted);
+}
+
+.newsletter-input:focus {
+  border-color: var(--color-gold);
+  box-shadow: none;
+}
+
+.newsletter-submit {
+  padding: 0 16px;
+  border-radius: 0 4px 4px 0;
+  background-color: var(--color-gold);
+  color: var(--color-espresso);
+  font-weight: 600;
+  font-size: 0.875rem;
+  height: 42px;
+}
+
+.newsletter-submit:hover {
+  background-color: var(--color-gold-hover);
+}
+
+.newsletter-status-error {
+  font-size: 0.75rem;
+  color: #E26A6A;
+  margin-top: 2px;
+}
+
+.newsletter-status-success {
+  font-size: 0.75rem;
+  color: #7BC597;
+  margin-top: 2px;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--color-espresso-light);
+  padding-top: 24px;
+  font-size: 0.8125rem;
+  color: var(--color-espresso-muted);
+}
+
+.copyright-text a:hover {
+  color: var(--color-white);
+}
+
+.shipping-banner-text {
+  font-weight: 500;
+}
+
+/* Responsive Overrides */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+  .brand-col {
+    grid-column: span 2;
+  }
+  .newsletter-col {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .brand-col, .newsletter-col {
+    grid-column: span 1;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
